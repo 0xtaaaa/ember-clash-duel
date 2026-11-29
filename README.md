@@ -1,8 +1,8 @@
 # Ember Clash
 
-[![Competition](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/0xtaaaa/ember-clash-duel/competition.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
-[![Rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/0xtaaaa/ember-clash-duel/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
-[![Reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/0xtaaaa/ember-clash-duel/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/0xtaaaa/ember-clash-duel/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/0xtaaaa/ember-clash-duel/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
 
 A two-player fighting game for the make.fun bounty — **KIRA**, the ember
 brawler, against **NOX**, the frost grappler, duelling on a lantern-lit
